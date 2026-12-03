@@ -1,6 +1,6 @@
 # Dataplane — a pcap packet parser in Rust
 
-This is a program that reads incoming packets from a predefined file "pcap_file.pcap" found in the project root.
+This is a program that reads incoming packets from a predefined file "data/pcap_file.pcap".
 Usage: In order to run the program, use the command "cargo run".
 
 Global Header → Packet header → Ethernet Header → IPv4/IPv6 → TCP/UDP

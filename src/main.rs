@@ -1,11 +1,11 @@
-use dataplane::handlers::{
+use dataplane::pcap::handlers::{
     handle_ethernet_header, handle_global_header, handle_ip_header, handle_packet_header,
     handle_transport,
 };
 use std::fs;
 
 fn main() {
-    let file = "pcap_file.pcap";
+    let file = "data/pcap_file.pcap";
 
     //Read the file into a vector
     let bytes = match fs::read(file) {

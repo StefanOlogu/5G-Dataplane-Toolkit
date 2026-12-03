@@ -1,6 +1,6 @@
-use crate::container_format::{PcapGlobalHeader, PcapPacketHeader};
-use crate::ethernet::EthernetHeader;
-use crate::{container_format, ethernet, ip, transport};
+use crate::net::ethernet::EthernetHeader;
+use crate::net::{ethernet, ip, transport};
+use crate::pcap::container_format::{self, PcapGlobalHeader, PcapPacketHeader};
 use std::error::Error;
 
 type TransportInfo<'a> = Option<(&'a [u8], u8)>;
